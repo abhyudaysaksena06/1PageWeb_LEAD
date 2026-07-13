@@ -1,0 +1,55 @@
+/* ============================================================
+   LEAD 2026 — global shell styles
+   Only a reset, shared fonts, and page-level layout live here.
+   Every section defines its own design tokens inside its own
+   folder so features stay scoped and can't leak onto siblings.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+/* Anton is served locally from /public/fonts and shared by Events + Gallery */
+@font-face {
+  font-family: 'Anton';
+  src: url('/fonts/Anton-Regular.ttf') format('truetype');
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  background: #05030d;
+  color: #f6f4ef;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* One-page shell: sections stack in document order */
+.site-root {
+  position: relative;
+  width: 100%;
+}
+
+.site-section {
+  position: relative;
+  width: 100%;
+}

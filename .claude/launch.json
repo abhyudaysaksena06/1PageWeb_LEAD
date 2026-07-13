@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "LEAD One-Page",
+      "runtimeExecutable": "D:\\1PAGEWEB_LEAD\\actual\\start-dev.bat",
+      "runtimeArgs": [],
+      "port": 5180,
+      "autoPort": true
+    }
+  ]
+}
